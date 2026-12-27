@@ -1,0 +1,22 @@
+{
+  "name": "helpdesk-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Course HelpDesk REST API built with Express.js and MongoDB/Mongoose",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed:admin": "node src/seedAdmin.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^9.13.6"
+  },
+  "allowScripts": {
+    "bcrypt@6.0.0": true
+  }
+}
